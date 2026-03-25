@@ -1,0 +1,11 @@
+# Local env
+.env
+
+# Candidate local Word-conversion source
+docs/REPORT_FOR_WORD.md
+docs/Отчёт.docx
+db/club-trim.dump
+
+# OS / editor
+.DS_Store
+Thumbs.db
